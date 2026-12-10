@@ -2583,14 +2583,14 @@
     "date": "1965-05-06",
     "rollcall": 50,
     "yea": 88,
-    "nay": 2,
+    "nay": 3,
     "dem_yea": 57,
-    "dem_nay": 2,
+    "dem_nay": 3,
     "rep_yea": 31,
     "rep_nay": 0,
     "ind_yea": 0,
     "ind_nay": 0,
-    "result": "Passed 88-2",
+    "result": "Passed 88-3",
     "yea_meaning": "Yea = fund the escalating U.S. military effort in Vietnam (the 'Americanization' supplemental)",
     "yea_supports_force": true,
     "voteview_url": "https://voteview.com/rollcall/RS0890050",
@@ -2598,8 +2598,10 @@
     "source_urls": [
      "https://voteview.com/rollcall/RS0890050",
      "https://voteview.com/api/download?rollcall_id=RS0890050",
-     "APSR replication: Data_files/Votes_and_Polls/War_votes.csv"
-    ]
+     "APSR replication: Data_files/Votes_and_Polls/War_votes.csv",
+     "CQ Almanac 1965 (cqal65-1258857): Senate passed 88-3; nays Gruening, Morse, Nelson"
+    ],
+    "tally_note": "Congressional Quarterly Almanac 1965 and Sen. Gruening's floor statement record him voting no; Voteview's member file codes him 'announced yea' (88\u20132)."
    },
    {
     "chamber": "Senate",
