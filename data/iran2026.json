@@ -1,8 +1,8 @@
 {
- "source": "us_iran_2026_daily_combat_data.xlsx",
+ "source": "us_iran_2026_daily_combat_data.xlsx (through 2026-08-17); 2026-08-18..2026-09-19 web-verified 2026-09-19 (WaPo/CNN/Bloomberg Aug 30 Larak strike; Stars&Stripes/Al Jazeera Sept 1 ~100-strike wave; Axios Sept 2 first tanker strikes; CNN/NPR Sept 5 and CNBC/Al Jazeera Sept 8 tanker strikes; Times of Israel/Axios Sept 14 IRGC boats vs USV; GlobalSecurity daily updates for pause days). Larak strike dated Aug 30 US time (GlobalSecurity has Aug 31 local). Aug 30-Sep 2 coded flareup (author call, 2026-09-19: 4-day exchange, not a sustained campaign). Pause 09-26..10-02 web-verified 2026-10-02 (GlobalSecurity Day 216: 24th consecutive no-strike period; unattributed Sept 30 Hormuz tanker strikes not US-attributed). 10-03..10-13 web-verified 2026-10-13 (GlobalSecurity Day 219/225, JINSA 10.5-10.12 updates): pause except 10-10 flareup \u2014 US fighter disabled blockade-runner M/V Ocean Molica, Gulf of Oman (CENTCOM; blockade enforcement, first acknowledged US strike near Iran in a month). Iranian/unattributed tanker hits and the 10-10/10-11 Houthi strikes on Riyadh airport are not US kinetic action. 10-13 provisional (current day). 10-14..10-21 web-verified 2026-10-21 (Wikipedia war timeline, JINSA 10.19 PDF read in full, GlobalSecurity Day 231, Critical Threats, CENTCOM releases): pause all days \u2014 no US strike, no blockade-enforcement fire after Ocean Molica; near-daily Iranian/unattributed tanker attacks and Saudi-coalition (not US) strikes in Yemen are not US kinetic action. One OSINT claim of continued CENTCOM nightly strikes (iranwarlive.com) failed the two-source check and was discarded. 10-22..10-25 web-verified 2026-10-25 (Critical Threats Iran Updates 10-22/10-23, CBS/Fox/Times of Israel/Al Jazeera liveblogs, Wikipedia war timeline, AP 10-25): pause all days \u2014 no U.S. strike or blockade-enforcement fire; White House 10-22 'will not be attacking Iran at any time prior to the midterm elections'; Trump 10-25 'there will not be a strike today'. Discarded on the two-source rule: an Israeli-outlet/OSINT claim of a U.S. strike on IRGC launchers near Sirik late 10-21 (CENTCOM silent, Critical Threats: no confirmed U.S. strikes) and an Iranian-only claim (Tasnim) of a U.S. LUCAS drone downed over Bandar Abbas 10-25. IRGC mine/vessel claims, the IRGC drone strike near Erbil, Houthi missiles at Riyadh/Taif/Yanbu and Saudi-coalition strikes are not U.S. kinetic action. 10-25 provisional (current day; GlobalSecurity/ISW pages unreachable this run). 2026-10-31 run: pause verified 10-26..10-31 \u2014 no U.S. kinetic action reported any day (Critical Threats 10-26: Mecca Pact officials in Tehran on a new ceasefire amid U.S./Israeli strike preparations; CNN 10-26: strikes possible 'within 96 hours' of an order but none ordered; ToI liveblog 10-31: Rubio says Trump undecided and prefers diplomacy, Vance letter to Iranian officials). 10-25 LUCAS re-check: Reuters/ground.news carried the Tasnim claim of a U.S. LUCAS one-way drone downed over Bandar Abbas; CENTCOM did not confirm, Pentagon 'assessing', no independent evidence of a U.S. strike that day \u2014 Iranian-claim-only, kept OUT of the strip. 10-31 provisional (current day). 2026-11-08 run: 11-01 quiet; 11-02 FLAREUP \u2014 unannounced U.S. strikes on Iranian SAM sites in the Strait of Hormuz (AP/PBS 11-03 citing a U.S. official; Iranian state media reported explosions on Qeshm/Hengam and near Bandar Abbas), eve of the midterms; 11-03 midterms, no strikes; 11-04..11-05 quiet (AJ 11-07 frames Qeshm as 'first attacks since the November 3 midterm elections'); 11-06 FLAREUP \u2014 Trump-confirmed 'minor strikes' on a Qeshm Island anti-aircraft system (ToI/JPost/ RFERL, confirmed late 11-06); 11-07..11-08 quiet (CENTCOM 'relatively calm'). 11-08 provisional (current day). 2026-11-13 run: pause verified 11-09..11-13 \u2014 no U.S. kinetic action reported any day (web sweep finds nothing after the 11-06 Qeshm strikes; ABC live blog 11-12/13: talks stalled, Trump posts 'We don't need a deal with Iran', Bessent touts the economic campaign; Al Jazeera 11-05: Democrats won both chambers, Trump allies distancing from the war). Houthi missile/drone attacks on Riyadh, the Aramco Tower and the East-West pipeline 11-08..11-10 and Saudi-coalition strikes on Sanaa are not U.S. kinetic action (relevant to 20042, not this strip). 11-13 provisional (current day). 2026-11-17 run: pause verified 11-14..11-17 \u2014 no U.S. kinetic action reported any day (AJ liveblog 11-16, CBS live updates). Iranian-side action is NOT the U.S. strip: IRGC drone strike on the U.S. radar system at Isa Air Base, Bahrain (intercepted, 11-16), a tanker mine hit near Hormuz, and Houthi advances in Yemen. U.S. posture: third carrier (USS Roosevelt) arrived 11-16; Qatar-mediated talks continue, Iran's seven conditions outstanding. 11-17 provisional (current day; Quorum statements indexed through 11-16 at pull time). 2026-11-21 run: 11-17 RECODED pause->FLAREUP \u2014 the provisional pause day turned out to carry a confirmed U.S. strike after that morning's pull: U.S. fighter jets destroyed an IRGC missile launch site on Qeshm with precision munitions, called self-defense, after Iranian drones hit Bahrain (CNN 11-17, Iran Intl/Bloomberg, Rigzone 11-18). 11-18 Iranian drone retaliation at Ali Al Salem AB, Kuwait (intercepted) is not U.S. action. 11-18..11-21 pause \u2014 no confirmed U.S. kinetic action; one DISCARDED single-source claim: Gulf News 11-21 liveblog (citing Tasnim) of a fresh U.S. strike near Qeshm city ~18:50 local plus an Iranian SAM fired at a U.S. F-16 \u2014 Iranian officials themselves split (provincial official: controlled disposal of unexploded ordnance), no wire confirmation; RE-CHECK next run. 11-21 provisional (current day). 2026-11-28 run: 11-07 RECODED pause->FLAREUP \u2014 CENTCOM disabled the St. Kitts-flagged M/V Huda (blockade-runner leaving an Iranian port) with precision munitions to the stern in the Gulf of Oman; multi-source (Anadolu/ANI/euronews/Gulf News/Marine Insight), IMO verified ~17nm off Oman; missed by earlier sweeps \u2014 CENTCOM blockade-enforcement strikes are routinely underreported, its running tally (158 compliant / 6 disabled as of 11-26) implies occasional disabling strikes between sweeps. 11-26 FLAREUP \u2014 U.S. aircraft disabled the Palau-flagged M/V Pacific Archer (ex Bandar Abbas, ignored warnings) in the Gulf of Oman on Thanksgiving; CENTCOM statement + video (Fox/JPost/Kyiv Post/Mediaite). 11-20/21 Tasnim fresh-Qeshm claim: CLOSED, no wire pickup anywhere, stays out. 11-18..11-25 and 11-27..11-28 pause \u2014 no other U.S. kinetic action found (ABC liveblog through 11-22; CBS through 11-20; AJ liveblog 404s; Thanksgiving-week coverage thin). IRGC claims (MQ-1 shootdown 11-22, F-16 damage 11-21 US-denied) are claims, not U.S. action. 11-28 provisional (current day). 2026-12-08 run: 11-22..12-08 RECODED to SUSTAINED \u2014 U.S. officials disclosed (to Western media 12-02; Critical Threats Iran Update 12-04) near-daily U.S. strikes on Iranian cruise-missile launch sites along the Strait of Hormuz SINCE 11-22; Time 12-03 (citing officials + an NYT report that strikes are more frequent than publicly disclosed): strikes on Iranian air-defense and cruise-missile sites 'nearly every other day for the past 10 days'. Two independent outlets citing officials = two-source met; the span supersedes the 11-22..11-28 pause/flareup coding of the 11-28 run (the 11-26 Pacific Archer disabling and the 11-29 CENTCOM destruction of an IRGC mine-laying USV (Stars & Stripes/CENTCOM) and the 12-06 disabling of the Angola-flagged gas carrier M/T Fogas (CENTCOM release + Bloomberg/ABC/The Hill; blockade tally 166 redirected / 7 disabled) fall inside it). 12-04 U.S. F-16 downed near Hormuz: CENTCOM preliminary finding is FRIENDLY FIRE by another U.S. aircraft during Iranian drone/missile launches at shipping (CBS 12-06; WaPo had reported a SAM) \u2014 a U.S. loss, not a strike event, and the friendly-fire finding postdates it; pilot ejected, rescued by USV. Iranian-claim-only items kept OUT: 11-29 'U.S. drone struck a fishing boat off Serik' (Iranian army claim); 12-05 IRGC claim of capturing an unmanned U.S. vessel; recurring IRGC announcements of tankers hitting 'sea mines' (11-24, 11-27, 11-29, 12-01) and the 12-04/12-05 unattributed projectile hits on tankers off Dibba/Fujairah (UKMTO: attribution unknown) are not U.S. action. 12-08 provisional (current day; sustained-campaign cadence assumed to continue absent any report it stopped). | 2026-12-10: Nov 22-Dec 8 recoded sustained -> flareup on the author's instruction (\"classify that as flareup\"): officials (NYT via Time, Dec 3) describe strikes on Hormuz launch sites \"almost every other day\", not sustained combat.",
  "coverage": [
   "2026-02-28",
-  "2026-08-17"
+  "2026-12-08"
  ],
  "levels": {
   "sustained": "Sustained U.S. combat",
@@ -119,6 +119,101 @@
    "start": "2026-07-30",
    "end": "2026-08-17",
    "level": "pause"
+  },
+  {
+   "start": "2026-08-18",
+   "end": "2026-08-29",
+   "level": "pause"
+  },
+  {
+   "start": "2026-08-30",
+   "end": "2026-09-02",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-09-03",
+   "end": "2026-09-04",
+   "level": "pause"
+  },
+  {
+   "start": "2026-09-05",
+   "end": "2026-09-05",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-09-06",
+   "end": "2026-09-07",
+   "level": "pause"
+  },
+  {
+   "start": "2026-09-08",
+   "end": "2026-09-08",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-09-09",
+   "end": "2026-09-13",
+   "level": "pause"
+  },
+  {
+   "start": "2026-09-14",
+   "end": "2026-09-14",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-09-15",
+   "end": "2026-10-09",
+   "level": "pause"
+  },
+  {
+   "start": "2026-10-10",
+   "end": "2026-10-10",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-10-11",
+   "end": "2026-11-01",
+   "level": "pause"
+  },
+  {
+   "start": "2026-11-02",
+   "end": "2026-11-02",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-11-03",
+   "end": "2026-11-05",
+   "level": "pause"
+  },
+  {
+   "start": "2026-11-06",
+   "end": "2026-11-06",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-11-07",
+   "end": "2026-11-07",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-11-08",
+   "end": "2026-11-16",
+   "level": "pause"
+  },
+  {
+   "start": "2026-11-17",
+   "end": "2026-11-17",
+   "level": "flareup"
+  },
+  {
+   "start": "2026-11-18",
+   "end": "2026-11-21",
+   "level": "pause"
+  },
+  {
+   "start": "2026-11-22",
+   "end": "2026-12-08",
+   "level": "flareup"
   }
  ]
 }
