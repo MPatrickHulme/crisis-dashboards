@@ -26,8 +26,8 @@ figure.breadth figcaption{font-family:-apple-system,system-ui,sans-serif;font-si
 <p class="tag">Congressional sentiment and roll-call voting on the use of military force across 29 select U.S. crises and wars, 1898&ndash;2026.<br>
 <span class="tag2">The full CSUMF dataset covers 270 crises and wars, 1873&ndash;2026.</span></p>
 <figure class="breadth">
- <a href="assets/csumf_breadth.png?v=20261210" target="_blank" rel="noopener"><img src="assets/csumf_breadth.png?v=20261210" alt="CSUMF statements by medium, and coverage across time" loading="lazy"></a>
- <figcaption>1,097,759 classified statements across 270 crises and wars, 1873&ndash;2026. Note the log scale on the lower panel.</figcaption>
+ <a href="assets/csumf_breadth.png?v=final_20261210b_5" target="_blank" rel="noopener"><img src="assets/csumf_breadth.png?v=final_20261210b_5" alt="CSUMF statements by medium, and coverage across time" loading="lazy"></a>
+ <figcaption>1,097,759 classified statements across 270 crises and wars, 1873&ndash;2026. Note the log scale on the lower panel.<br><span style="color:#7b8794">The book&rsquo;s totals (1,115,105 statements, 263 crises) count every row of the analysis files. The site counts members&rsquo; own words only, so it leaves out 13,863 CQ Almanac and FRUS rows (third-person accounts), 3,480 bill summaries (third person) and 3 rows without a label (1,115,105 &minus; 17,346 = 1,097,759). 270 = 263 crises + 7 wars.</span></figcaption>
 </figure>
 <a class="cta" href="index_all.html">View All Crises (Select Examples) &rarr;</a>
 
@@ -35,8 +35,8 @@ figure.breadth figcaption{font-family:-apple-system,system-ui,sans-serif;font-si
 
 <figure class="overview">
  <figcaption class="ovcap"><b>Seven wars.</b> Monthly Congressional Support Score across the span of each war, shaded by sign. Dotted lines mark the onset of U.S. combat and major turning points. Sources (share of statements, members&rsquo; own words): World War I: Congressional Record 98%; World War II: Congressional Record 67%, committee hearings 33%; Korea: committee hearings 62%, Congressional Record 38%; Vietnam: committee hearings 60%, Congressional Record 40%; the Gulf War: committee hearings 65%, Congressional Record 35%; Afghanistan: committee hearings 35%, Quorum 32%, Congressional Record 18%, Tweets of Congress 11%; Iraq: committee hearings 46%, Congressional Record 33%, Quorum 16%.</figcaption>
- <a href="assets/seven_wars_monthly.png?v=20261210" target="_blank" rel="noopener">
-  <img src="assets/seven_wars_monthly.png?v=20261210" alt="Monthly congressional support for the use of force across seven American wars, 1914 to 2021" loading="lazy">
+ <a href="assets/seven_wars_monthly.png?v=final_20261210b_5" target="_blank" rel="noopener">
+  <img src="assets/seven_wars_monthly.png?v=final_20261210b_5" alt="Monthly congressional support for the use of force across seven American wars, 1914 to 2021" loading="lazy">
  </a>
  <div class="ovnote">Each war also has its own interactive panel below.</div>
 </figure>
@@ -75,7 +75,7 @@ figure.breadth figcaption{font-family:-apple-system,system-ui,sans-serif;font-si
 <div class="note" style="border-top:none;margin-top:6px;padding-top:0">29 pages, 580,997 statements in total (pages overlap: the war pages contain their crisis pages&rsquo; periods, and the two Syria 2013 views share one set of statements).</div>
 <div class="note">Sentiment is the mean per-lawmaker position on U.S. military force (−0.5 oppose … +0.5 support) from a
 three-model AI ensemble (Grok + Luna + Gemini; Claude Opus breaks three-way splits and cases where one model alone finds a statement relevant) classifying members&rsquo; own words &mdash;
-floor speeches, committee hearings, press releases, broadcast interviews and social media (one scope on every page); members are weighted equally within each period. 206 roll-call votes were independently verified
+floor speeches, committee hearings, press releases, broadcast interviews and social media (one scope on every page); members are weighted equally within each period. 201 roll-call votes were independently verified
 against Senate and House Clerk records, voteview, GovTrack and congress.gov.
-<a href="verified_rollcall_votes.json">Download the verified vote data (JSON)</a>. Data: CSUMF final release (<code>final_live</code>), deduplicated analysis files; aggregates only.</div>
+<a href="verified_rollcall_votes.json">Download the verified vote data (JSON)</a>. Data: CSUMF final release (<code>final_20261210b</code>), deduplicated analysis files; aggregates only; codebook and replication package available from the author.</div>
 </body></html>

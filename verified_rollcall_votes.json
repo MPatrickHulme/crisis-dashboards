@@ -5303,7 +5303,7 @@
      "https://voteview.com/rollcall/RH1090606",
      "https://www.congress.gov/109/crec/2005/11/18/CREC-2005-11-18-pt1-PgD1247-2.pdf"
     ],
-    "rollcall": 2005
+    "rollcall": 608
    },
    {
     "chamber": "House",
@@ -5330,7 +5330,7 @@
      "https://voteview.com/static/data/out/members/H109_members.csv",
      "https://www.govinfo.gov/content/pkg/BILLS-109hres612eh/html/BILLS-109hres612eh.htm"
     ],
-    "rollcall": 2005
+    "rollcall": 648
    },
    {
     "chamber": "Senate",
@@ -5387,7 +5387,7 @@
      "https://www.govinfo.gov/content/pkg/BILLS-109hres861eh/html/BILLS-109hres861eh.htm",
      "https://www.congress.gov/bill/109th-congress/house-resolution/861"
     ],
-    "rollcall": 2006
+    "rollcall": 288
    },
    {
     "chamber": "Senate",
