@@ -1849,6 +1849,30 @@
     ],
     "_notes": "CONFIRMED 2026-11-21 from the official Senate record, parsed member by member in the browser (senate.gov WAF blocks curl). 119-2 vote 269, vote_date 'November 19, 2026, 02:01 PM', question 'On the Concurrent Resolution H.Con.Res. 93', result 'Concurrent Resolution Rejected', count 48-51, absent 1. Members parse to D 43Y/1N (Fetterman D-PA)/1NV (Murphy D-CT); R 3Y (Collins R-ME, Murkowski R-AK, Paul R-KY), 50N; I 2Y (King, Sanders). Identities hold: 43+3+2=48, 1+50=51. This is the Moulton vehicle that passed the House 220-204 on 2026-09-15 (clerk roll 307) and sat with Senate Foreign Relations since 09-16; it is distinct from H.Con.Res. 89 (Jayapal), rejected 49-50 by the Senate on 09-24 (roll 244). Compared with roll 244, Tillis (R-NC) moved from Yea to Nay, so the R yeas fall from 4 to 3 and the margin widens 49-50 -> 48-51; the vote came the same week as the 11-17 US strike on the Qeshm IRGC missile site and after Democrats won both chambers in the 11-03 midterms. Voteview 119-2 Senate ingest still stops short (predicted id RS1190928 = clerk 269 + 659; RS1190903 for roll 244 still 404s as of 2026-11-21), so voteview_url is left empty; fill it once RS1190928 resolves. yea_supports_force is false: a Yea adopts a withdrawal direction; as a concurrent resolution it is not presented to the President.",
     "yea_supports_force": false
+   },
+   {
+    "chamber": "House",
+    "bill": "H.Con.Res. 126",
+    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+    "vote_question": "On Agreeing to the Resolution",
+    "date": "2026-12-10",
+    "rollcall": "354",
+    "yea": "213",
+    "nay": "208",
+    "dem_yea": "209",
+    "dem_nay": "0",
+    "rep_yea": "4",
+    "rep_nay": "207",
+    "ind_yea": "0",
+    "ind_nay": "1",
+    "result": "Passed 213-208 (0 present; 11 not voting: R Barrett, Cammack, Donalds, Dunn, Miller-Meeks, Nunn, Roy; D Correa, McBath, Stevens, Wilson (FL))",
+    "yea_meaning": "Direct the President under War Powers Resolution sec. 5(c) to remove US forces from hostilities with Iran (R yeas: Davidson, Fitzpatrick, Mace, Massie; I Kiley (CA) nay; no D nays)",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
+    "rollcall_url": "https://clerk.house.gov/Votes/2026354",
+    "voteview_url": "",
+    "source_urls": "['https://clerk.house.gov/evs/2026/roll354.xml', 'https://clerk.house.gov/Votes/2026354']",
+    "_notes": "CONFIRMED 2026-12-11 from the official House Clerk roll-call XML (evs/2026/roll354.xml, 10-Dec-2026 5:38 PM), parsed member by member in the in-app browser: 432 recorded votes; party totals R 4-207-0-7, D 209-0-0-4, I 0-1-0-0 match the XML totals-by-party. Sponsor not recorded (congress.gov behind a Cloudflare check). voteview_url empty: RH1190714 not yet ingested (fill in once it resolves).",
+    "yea_supports_force": "False"
    }
   ],
   "notes": "20 verified Iran-2026 war-powers roll calls (all Yea=end hostilities)"
