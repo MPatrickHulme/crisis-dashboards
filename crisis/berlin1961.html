@@ -137,8 +137,8 @@ function render(){
    s+=`<line x1="${x(COMBAT)}" x2="${x(COMBAT)}" y1="${y0}" y2="${y1}" stroke="${GOLD}" stroke-dasharray="2 4" stroke-width="1.6"/>`;
   const cd=new Date(COMBAT).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});   // ISO dates parse as UTC midnight
   const rightSide=x(COMBAT)<ML+iw*0.75, tx=rightSide?x(COMBAT)+6:x(COMBAT)-6, anc=rightSide?"start":"end";
-  s+=`<text x="${tx}" y="${yL(0.5)}" font-size="11.5" fill="${GOLD}" font-style="italic" text-anchor="${anc}">${CFG.combat_label}</text>`;
-  s+=`<text x="${tx}" y="${yL(0.5)+15}" font-size="11.5" fill="${GOLD}" font-style="italic" text-anchor="${anc}">(${cd})</text>`;}
+  s+=`<text x="${tx}" y="${yL(CFG.combat_y??0.5)}" font-size="11.5" fill="${GOLD}" font-style="italic" text-anchor="${anc}">${CFG.combat_label}</text>`;
+  s+=`<text x="${tx}" y="${yL(CFG.combat_y??0.5)+15}" font-size="11.5" fill="${GOLD}" font-style="italic" text-anchor="${anc}">(${cd})</text>`;}
 
  let _evn=0;
  for(const [ed,elbl] of (CFG.events||[])){ const et=new Date(ed).getTime();
@@ -163,7 +163,9 @@ function render(){
    for(const q of pts(m,ALT)) if(q) s+=`<circle cx="${x(q[0])}" cy="${yL(q[1])}" r="2.4" fill="${col}"/>`;}
   if(m==="all") s+=area(pts(m,MAIN));
   s+=`<path d="${path(pts(m,MAIN))}" fill="none" stroke="${col}" stroke-width="2.6"/>`;
-  for(const q of pts(m,MAIN)) if(q) s+=`<circle cx="${x(q[0])}" cy="${yL(q[1])}" r="3.2" fill="${col}"/>`;}
+  for(const q of pts(m,MAIN)) if(q) s+=`<circle cx="${x(q[0])}" cy="${yL(q[1])}" r="3.2" fill="${col}"/>`;
+  for(const [d,[v,n]] of Object.entries(wk.series[m].tri_thin||{})){ const t=new Date(d).getTime(); if(t<X0||t>X1) continue;   // windows below the member threshold: open circles, never joined
+   s+=`<circle cx="${x(t)}" cy="${yL(v)}" r="3" fill="#fff" stroke="${col}" stroke-width="1.3"><title>${{all:"All members",R:"Republicans",D:"Democrats"}[m]||m}, three weeks to the week of ${d}: only ${n} member${n>1?"s":""} took a stance (${v>0?"+":""}${v.toFixed(2)})</title></circle>`;}}
  for(const [ld,ly,lt] of (CFG.plot_labels||[])){   // per-crisis direct labels on the plot
   const lt0=new Date(ld).getTime(); if(!(lt0>=X0&&lt0<=X1)) continue;
   s+=`<text x="${x(lt0)}" y="${yL(ly)}" text-anchor="middle" font-size="13" font-weight="bold" font-style="italic" fill="#333" stroke="#fff" stroke-width="3.5" paint-order="stroke">${lt}</text>`;}
